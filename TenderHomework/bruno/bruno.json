@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "Tender-API-Tests",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}
